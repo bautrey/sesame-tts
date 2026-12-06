@@ -121,8 +121,6 @@ sesame-tts/
     models.py
     run_csm.py
     watermarking.py
-    setup.py
-    requirements.txt
   docs/
     PRD.md
     TRD.md

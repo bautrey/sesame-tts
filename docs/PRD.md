@@ -310,7 +310,7 @@ These are the top-level acceptance criteria that validate the product is complet
 | Audio tooling | ffmpeg must be pre-installed on the host |
 | Deployment | Bare metal via launchd -- no Docker, no Kubernetes |
 | Network | Localhost-first; LAN access optional via config |
-| Upstream files | Upstream reference files (generator.py, models.py, watermarking.py, run_csm.py, setup.py, requirements.txt) moved to `upstream/` for reference; not used in production inference path. Server code lives in project root or `src/` |
+| Upstream files | Upstream reference files (generator.py, models.py, watermarking.py, run_csm.py) moved to `upstream/` for reference; the original setup.py and pinned requirements.txt were removed (their pins carried unpatched CVEs and nothing installs them; see git history); not used in production inference path. Server code lives in project root or `src/` |
 | Repo ownership | Personal repo under the **bautrey** GitHub account (not FortiumPartners) |
 
 ---
